@@ -11,9 +11,6 @@
 - [Mini Content-Addressable-Storage](https://github.com/SteliosSpanos/mini-CAS): A content-addressable storage (CAS) system inspired by CVMFS. Mini-CAS stores files by their SHA-256 hash rather than their original path, enabling automatic deduplication, efficient storage management and verification with merkle trees. (Golang / Docker / SQLite)
 - [D-State-Debugger](https://github.com/SteliosSpanos/dstate-debugger): Linux debugging tool that detects and diagnoses processes stuck in D-state (uninterruptible sleep). Scans /proc to identify blocked processes, reads kernel stack traces, maps syscalls to names, and reports what they're blocked on. (C)
 
-## Contributed to
-- [CVMFS](https://github.com/cvmfs/cvmfs)
-
 ## Socials
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/stylianos-spanos) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:stylspan19@gmail.com) 
 
