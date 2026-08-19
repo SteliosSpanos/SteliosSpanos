@@ -1,6 +1,7 @@
 # Hi I'm Stelios, a CS Student with a passion for cloud, software engineering and security
 
 ## About Me
+- Co-Lead @ Google Developer Group on Campus UniWA
 - Studying Computer Engineering & Informatics @ University of West Attica
 - Building personal projects in my free time
 - Passionate about bridging theory and real-world applications
