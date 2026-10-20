@@ -8,7 +8,7 @@
 
 ## Projects
 - [Secure Agents](https://github.com/SteliosSpanos/secure-agents): A B2B SaaS platform providing autonomous AI agents for SMBs (law firms, medical clinics, accountants) with a focus on absolute data privacy and GDPR compliance. This system utilizes a Zero-Trust AWS architecture, ephemeral containerization, and kernel-level security to ensure sensitive client data remains private and secure.
-- [Mini Content-Addressable-Storage](https://github.com/SteliosSpanos/mini-CAS): A content-addressable storage (CAS) system inspired by CVMFS. Mini-CAS stores files by their SHA-256 hash rather than their original path, enabling automatic deduplication, efficient storage management and verification with merkle trees. (Golang / Docker / SQLite)
+- [Spotd](https://github.com/SteliosSpanos/spotd): A Spotify companion daemon in Go. It tracks your listening history in SQLite, serves stats and playback control over gRPC, and runs safe playlist jobs (backup, restore, dedupe, sort).
 - [D-State-Debugger](https://github.com/SteliosSpanos/dstate-debugger): Linux debugging tool that detects and diagnoses processes stuck in D-state (uninterruptible sleep). Scans /proc to identify blocked processes, reads kernel stack traces, maps syscalls to names, and reports what they're blocked on. (C)
 
 ## Socials
