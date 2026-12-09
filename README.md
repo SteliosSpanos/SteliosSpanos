@@ -9,7 +9,7 @@
 ## Projects
 - [Secure Agents](https://github.com/SteliosSpanos/secure-agents): A B2B SaaS platform providing autonomous AI agents for SMBs (law firms, medical clinics, accountants) with a focus on absolute data privacy and GDPR compliance. This system utilizes a Zero-Trust AWS architecture, ephemeral containerization, and kernel-level security to ensure sensitive client data remains private and secure.
 - [Spotd](https://github.com/SteliosSpanos/spotd): A Spotify companion daemon in Go. It tracks your listening history in SQLite, serves stats and playback control over gRPC, and runs safe playlist jobs (backup, restore, dedupe, sort).
-- [D-State-Debugger](https://github.com/SteliosSpanos/dstate-debugger): Linux debugging tool that detects and diagnoses processes stuck in D-state (uninterruptible sleep). Scans /proc to identify blocked processes, reads kernel stack traces, maps syscalls to names, and reports what they're blocked on. (C)
+- [K8s Rewind](https://github.com/SteliosSpanos/k8s-rewind): A real service on Kubernetes, and change-aware incident tooling built for it.
 
 ## Socials
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/stylianos-spanos) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:stylspan19@gmail.com) 
